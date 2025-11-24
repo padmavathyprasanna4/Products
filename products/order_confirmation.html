@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Order Confirmation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    .order-container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+
+    .order-item {
+      background: linear-gradient(90deg, #ffd35a, #ff9117);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      color: #5a3300;
+    }
+
+    .order-item img {
+      width: 80px;
+      height: 70px;
+      border-radius: 8px;
+      object-fit: cover;
+      margin-right: 16px;
+    }
+
+    .total-box {
+      background: linear-gradient(90deg, #ffd35a, #ff9117);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 20px;
+      font-weight: 700;
+      color: #5a3300;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container py-4">
+
+  <h1 class="page-title">Order Completed</h1>
+  <p class="text-muted">Thank you! Your order has been received.</p>
+
+  <div id="orderItems" class="order-container"></div>
+
+  <div id="orderTotal" class="total-box"></div>
+
+  <div class="d-flex mt-4 gap-2">
+    <a href="products.html" class="btn btn-dark">Back to Products</a>
+    <a href="cart.html" class="btn btn-outline-dark">View Cart</a>
+  </div>
+
+</div>
+
+<!-- JS File -->
+<script src="order_confirmation.js"></script>
+
+</body>
+</html>

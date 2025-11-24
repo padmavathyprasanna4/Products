@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Classic Wooden Coffee Table",
+    "image": "productsimages/product1.png",
+    "price": 25000,
+    "description": "A premium solid-wood coffee table with a smooth matte finish and rounded corners."
+  },
+  {
+    "name": "Minimalist Glass Center Table",
+    "image": "productsimages/product2.png",
+    "price": 18000,
+    "description": "A sleek glass-top table with stainless steel legs perfect for modern living rooms."
+  },
+  {
+    "name": "Vintage Oak Tea Table",
+    "image": "productsimages/product3.png",
+    "price": 15000,
+    "description": "Retro design with polished oak finish and bottom shelf for extra storage space and style."
+  },
+  {
+    "name": "Compact Side Table",
+    "image": "productsimages/product4.png",
+    "price": 8000,
+    "description": "Small and sturdy, designed to fit any corner or beside your sofa fits things to place and used for multiple purposes."
+  },
+  {
+    "name": "Industrial Style Coffee Table",
+    "image": "productsimages/product5.png",
+    "price": 32000,
+    "description": "Strong metal frame with rustic wood for a raw industrial look."
+  },
+  {
+    "name": "Round Marble Top Table",
+    "image": "productsimages/product6.png",
+    "price": 28000,
+    "description": "Elegant round table with marble top and gold finish legs."
+  },
+  {
+    "name": "Dining Table",
+    "image": "productsimages/product7.png",
+    "price": 9000,
+    "description": "Lightweight dining table perfect for small spaces."
+  },
+  {
+    "name": "Dual Layer Storage Table",
+    "image": "productsimages/product8.png",
+    "price": 19000,
+    "description": "Comes with an open shelf and a hidden drawer for extra space."
+  },
+  {
+    "name": "Coffee Table",
+    "image": "productsimages/product9.png",
+    "price": 23000,
+    "description": "Handcrafted rattan style with a warm natural finish."
+  },
+  {
+    "name": "Luxury Walnut Coffee Table",
+    "image": "productsimages/product10.png",
+    "price": 35000,
+    "description": "Premium walnut wood with soft edges and a rich dark tone."
+  }
+]
